@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aula 11 JS</title>
+</head>
+<body>
+
+    <!-- Atividade 01
+Crie uma página HTML que contenha um botão com o texto "Clique Aqui". Ao clicar nesse botão,
+um alerta deve ser exibido com a mensagem: "Botão clicado!".
+
+Para isso, siga os passos:
+Crie a estrutura básica da página HTML, incluindo um botão com o id="meuBotao".
+
+No arquivo JavaScript (ou dentro de uma tag <script>), adicione um event listener ao botão
+para escutar o evento de clique.
+
+Quando o botão for clicado, exiba um alerta com a mensagem "Botão clicado!".
+
+Requisitos:
+Utilize o método addEventListener() para associar o evento de clique ao botão.
+
+A função associada ao clique deve exibir o alerta.
+
+Objetivo:
+Praticar a manipulação do DOM e o uso de event listeners para criar interações com o usuário. -->
+    
+
+
+    <button id="meuBotao">Clique aqui</button>
+
+    <script>
+        const btn = document.getElementById('meuBotao')
+
+        btn.addEventListener('click', function(){
+            alert('botão clicado')
+        })
+
+    </script>
+
+<!-- Atividade 02
+Nesta atividade, você vai criar um botão que permite adicionar itens a uma lista (<ul>)
+dinamicamente sempre que for clicado.
+
+Passo a Passo:
+Crie um botão e uma lista (<ul>) vazia no HTML.
+
+No JavaScript, use o método createElement() para criar novos itens da lista (<li>) e adicione-os
+à lista quando o botão for clicado.
+
+Utilize um campo de texto (<input>) para permitir que o usuário digite o conteúdo do novo
+item da lista.
+
+Objetivo:
+Praticar a manipulação do DOM e o uso de event listeners para criar interações com o usuário. -->
+
+<button id="meuBotao">Adicionar</button>
+
+    <ul id="lista"></ul>
+
+</body>
+</html>
